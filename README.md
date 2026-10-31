@@ -57,7 +57,7 @@ index.html              home page: hero, products, a Free vs Pro vs hosted-bot c
 how-gobli-works.html    How It Works: a short intro and the guide PDF download (the guide holds the detail)
 404.html                clean-URL fallback for direct/refreshed deep links
 about.html              Company > About
-donate.html             Support > Donate (SOL/ETH/BTC tip QR + copy)
+donate.html             Support > Donate (SOL/ETH tip QR + copy)
 terms.html              Legal > Terms
 privacy.html            Legal > Privacy
 disclaimer.html         Legal > Disclaimer
@@ -66,7 +66,7 @@ assets/
   home.js               index.html's 3D hero (ES module), with a still-image fallback
   buy.js                index.html's buy popup - separate from home.js so a 3D
                         failure (no WebGL, three.js download lost) can't break buying
-  donate.js             donate.html's QR codes + copy buttons, and the three
+  donate.js             donate.html's QR codes + copy buttons, and the two
                         donation addresses. Bump its ?v= in donate.html whenever an
                         address changes so no browser keeps a stale copy.
   redirect.js           hand-off used by 404.html and the three section aliases

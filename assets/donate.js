@@ -2,9 +2,8 @@
    Bump the ?v= on this file's <script> tag in donate.html whenever an
    address changes, so no browser keeps showing a stale one. */
 const DONATIONS = {
-  SOL: '5n71BQVWy4Rgp8PGKGdJjgz34nZMHvKvD76bAooXYnTK',
-  ETH: '0x7296E23Cb5F5A15D4dFc331B9b66f9aB35Fe1BDF',
-  BTC: 'bc1qx83v83tjs6elwxtylvd69w2rhtufhcvr8xlfex',
+  SOL: '2xkCvcaXH42U8Hf1cp5dbDUS8AdM1fPkN77T4Z7AjFxG',
+  ETH: '0x2988B6F160cA5C0e90D3F99d09d630afEd4a70Eb',
 };
 
 document.querySelectorAll('.donate-box').forEach((box) => {

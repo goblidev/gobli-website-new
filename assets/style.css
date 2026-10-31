@@ -341,8 +341,8 @@ body{
   padding:32px 28px;text-align:center;box-shadow:10px 10px 0 var(--purple)}
 .donate-box .eyebrow{margin-bottom:18px}
 
-/* multi-coin layout: three donate-boxes side by side, 1-col on tablet/mobile */
-.donate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+/* multi-coin layout: two donate-boxes side by side, 1-col on tablet/mobile */
+.donate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
 .donate-grid .donate-box{margin:0;max-width:none;width:100%}
 @media (max-width:880px){
   .donate-grid{grid-template-columns:1fr;max-width:420px;margin-inline:auto;gap:28px}
